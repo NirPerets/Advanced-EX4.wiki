@@ -7,7 +7,7 @@ cd tcpserver
 make
 ./server
 ```
-###Node Js Server
+### Node Js Server
 ```
 cd Server
 
@@ -16,7 +16,7 @@ npm install
 $env:NODE_ENV="local"
 node app.js
 ```
-###Create the MongoDB DataBase
+### Create the MongoDB DataBase
 1. Create a new connection with this connection string: 'mongodb://localhost:27017/'
 2. Create a database called Youtube
 3. Create three collections: 'users', 'categories', and 'movies'
